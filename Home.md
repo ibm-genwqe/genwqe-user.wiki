@@ -15,3 +15,5 @@
 + [Convey CAPI Developer Kit for Xilinx FPGAs](http://www.conveycomputer.com/products/eaglecapidevkit/)
 + [Alpha-Data: Coherent Accelerator Processor Interface (CAPI) for POWER8](http://www.alpha-data.com/dcp/capi.php)
 + [CAPI Developers Community](https://www.ibm.com/developerworks/community/blogs/a661532e-1ec6-442f-b753-4ebb2c8f861b/entry/welcome_to_the_capi_forum?lang=en)
++ [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
++ [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
