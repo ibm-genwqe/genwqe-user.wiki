@@ -8,3 +8,10 @@
 ### Links
 
 + [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
++ [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
++ [POWER8 Coherent Accelerator Processor Interface (CAPI)](http://www-304.ibm.com/webapp/set2/sas/f/capi/home.html)
++ [Nallatech Collaborates with OpenPOWER Foundation](http://www.nallatech.com/capi-fpga-accelerator-platform/)
++ [POWER8 CAPI Flash: In-memory expansion to speed data access](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/power8_capi_flash_in_memory_expansion_to_speed_data_access?lang=en)
++ [Convey CAPI Developer Kit for Xilinx FPGAs](http://www.conveycomputer.com/products/eaglecapidevkit/)
++ [Alpha-Data: Coherent Accelerator Processor Interface (CAPI) for POWER8](http://www.alpha-data.com/dcp/capi.php)
++ [CAPI Developers Community](https://www.ibm.com/developerworks/community/blogs/a661532e-1ec6-442f-b753-4ebb2c8f861b/entry/welcome_to_the_capi_forum?lang=en)
