@@ -5,7 +5,7 @@
 + [Generic Work Queue Engine (GenWQE) Application Programming Guide ](https://www.ibm.com/developerworks+ [Generic Work Queue Engine (GenWQE) Introduction](http://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabt/liabtkickoff.htm)
 /community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Generic_Work_Queue_Engine_GenWQE_Application_Programming_Guide?lang=en)
 
-### Feature Codes to order a full hight or a reduced hight GenWQE FPGA card for compression/decompression
+### Feature Codes to order GenWQE FPGA cards
 
 + EJ12 regular height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
 + EJ13 low profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
