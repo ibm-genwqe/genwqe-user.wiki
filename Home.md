@@ -13,6 +13,7 @@
 
 ### Links
 
++ [Initial posting of GenWQE Linux device driver on LKML](http://thread.gmane.org/gmane.linux.kernel/1607756)
 + [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
 + [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
 + [POWER8 Coherent Accelerator Processor Interface (CAPI)](http://www-304.ibm.com/webapp/set2/sas/f/capi/home.html)
