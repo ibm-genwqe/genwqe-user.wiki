@@ -2,7 +2,9 @@
 
 ### Documentation
 
++ [Generic Work Queue Engine (GenWQE) introduction](https://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabt/liabtkickoff.htm)
 + [Generic Work Queue Engine (GenWQE) Application Programming Guide ](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Generic_Work_Queue_Engine_GenWQE_Application_Programming_Guide?lang=en)
++ [IBM® SDK, Java™ Technology Edition, Version 8: Enabling hardware compression acceleration on Power Systems](https://www-01.ibm.com/support/knowledgecenter/SSYKE2_8.0.0/com.ibm.java.aix.80.doc/user/power_compression.html?lang=en)
 
 ### Feature Codes to order GenWQE FPGA cards
 
