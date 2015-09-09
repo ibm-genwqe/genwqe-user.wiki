@@ -11,19 +11,17 @@
 + EJ12 regular height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
 + EJ13 low profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
 
-### PCIe passthru Configuration for IBM System p
+#### PCIe passthru Configuration for IBM System p
 
 + [Linux on IBM Systems Enabling PCI passthrough](http://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabp/liabppcipassthrough.htm)
 
 Example how to setup the hard_limit parameter in your KVM-host XML config file:
 
-
-  <memory unit='KiB'>33554432</memory>
-  <currentMemory unit='KiB'>33554432</currentMemory>
-  <memtune>
-    <hard_limit unit='KiB'>134217728</hard_limit>
-  </memtune>
-
+    <memory unit='KiB'>33554432</memory>
+    <currentMemory unit='KiB'>33554432</currentMemory>
+    <memtune>
+      <hard_limit unit='KiB'>134217728</hard_limit>
+    </memtune>
 
 ### Links
 
