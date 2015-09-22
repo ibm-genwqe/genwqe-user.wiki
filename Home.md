@@ -35,7 +35,7 @@ Example how to setup the hard_limit parameter in your KVM-host XML config file:
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 
 
-# Build and install private version of software zlib
+## Build and install private version of software zlib
 
 Our hardware accelerated libz loads the software libz automatically using the dlopen/dlsym mechanism. If it happens that you have a very old Linux distro using a very old libz e.g. RHEL6.x using libz-1.2.3, the software fall-back mechanism does not work. Our lib requires at least 1.2.8. To overcome this problem, you can install a recent libz version in /opt/genwqe/lib, where our library searches first once it tries to load the software libz. The next sections describe how you install your private version of libz on your old distribution.
 
@@ -57,7 +57,7 @@ Normally you might assume that the ./configure step selects something like optim
 
     sudo make install
 
-5) And rebuild our software such that it will compile against the recent libz version. /opt/genwqe is used for searching headers and the software libz prior using the distribution version.
+5) Rebuild our software such that it will compile against the recent libz version. /opt/genwqe is used for searching headers and the software libz prior using the distribution version.
 
     make clean all
 
