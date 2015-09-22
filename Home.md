@@ -21,6 +21,8 @@ Example how to setup the hard_limit parameter in your KVM-host XML config file:
       <hard_limit unit='KiB'>134217728</hard_limit>
     </memtune>
 
+Not setting the hard_limit parameter correctly can result in severe performance reduction.
+
 ### Links
 + [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
 + [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
