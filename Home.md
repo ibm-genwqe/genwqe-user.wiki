@@ -34,7 +34,7 @@ Before you can build this code, please make sure you have installed the required
 
 ## Build this Code
 
-Building this software should work out of the box if you have installed all packages. Here an example how it should look like:
+Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
 
     [haver@fpga04g1 genwqe-user]$ make 
     make[1]: Entering directory '/home/haver/genwqe-user/lib'
@@ -107,6 +107,8 @@ Building this software should work out of the box if you have installed all pack
 	[CC]	csv2bin
     make[1]: Leaving directory '/home/haver/genwqe-user/tools'
     [haver@fpga04g1 genwqe-user]$ 
+
+If you encounter problems. Please file an issue, such that we can try to solve any problem.
 
 ## Build and install private version of software zlib
 
