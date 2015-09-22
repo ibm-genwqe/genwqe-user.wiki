@@ -27,6 +27,8 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 
 Before you can build this code, please make sure you have installed the required packages.
 
+- GNU make: make
+- git
 - Compiler, libc: gcc, glibc, glibc-devel
 - software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel
 
