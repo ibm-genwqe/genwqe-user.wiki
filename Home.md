@@ -23,19 +23,12 @@ Example how to setup the hard_limit parameter in your KVM-host XML config file:
 
 Not setting the hard_limit parameter correctly can result in severe performance reduction.
 
-### Links
-+ [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
-+ [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
-+ [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
-+ [POWER8 Coherent Accelerator Processor Interface (CAPI)](http://www-304.ibm.com/webapp/set2/sas/f/capi/home.html)
-+ [Nallatech Collaborates with OpenPOWER Foundation](http://www.nallatech.com/capi-fpga-accelerator-platform/)
-+ [POWER8 CAPI Flash: In-memory expansion to speed data access](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/power8_capi_flash_in_memory_expansion_to_speed_data_access?lang=en)
-+ [Convey CAPI Developer Kit for Xilinx FPGAs](http://www.conveycomputer.com/products/eaglecapidevkit/)
-+ [Alpha-Data: Coherent Accelerator Processor Interface (CAPI) for POWER8](http://www.alpha-data.com/dcp/capi.php)
-+ [CAPI Developers Community](https://www.ibm.com/developerworks/community/blogs/a661532e-1ec6-442f-b753-4ebb2c8f861b/entry/welcome_to_the_capi_forum?lang=en)
-+ [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
-+ [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
+## Dependencies
 
+Before you can build this code, please make sure you have installed the required packages.
+
+- gcc, glibc, glibc-devel.
+- zlib development files e.g. zlib.h. The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel.
 
 ## Build and install private version of software zlib
 
@@ -64,3 +57,17 @@ Normally you might assume that the ./configure step selects something like optim
     make clean all
 
 If you miss to rebuild the code, you might get header/library version mismatch. Use ZLIB_TRACE=0xf to see if something does not work as expected.
+
+### Links
++ [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
++ [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
++ [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
++ [POWER8 Coherent Accelerator Processor Interface (CAPI)](http://www-304.ibm.com/webapp/set2/sas/f/capi/home.html)
++ [Nallatech Collaborates with OpenPOWER Foundation](http://www.nallatech.com/capi-fpga-accelerator-platform/)
++ [POWER8 CAPI Flash: In-memory expansion to speed data access](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/power8_capi_flash_in_memory_expansion_to_speed_data_access?lang=en)
++ [Convey CAPI Developer Kit for Xilinx FPGAs](http://www.conveycomputer.com/products/eaglecapidevkit/)
++ [Alpha-Data: Coherent Accelerator Processor Interface (CAPI) for POWER8](http://www.alpha-data.com/dcp/capi.php)
++ [CAPI Developers Community](https://www.ibm.com/developerworks/community/blogs/a661532e-1ec6-442f-b753-4ebb2c8f861b/entry/welcome_to_the_capi_forum?lang=en)
++ [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
++ [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
+
