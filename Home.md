@@ -27,8 +27,8 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 
 Before you can build this code, please make sure you have installed the required packages.
 
-- gcc, glibc, glibc-devel.
-- zlib development files e.g. zlib.h. The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel.
+- Compiler, libc: gcc, glibc, glibc-devel
+- software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel
 
 ## Build and install private version of software zlib
 
