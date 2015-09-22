@@ -36,8 +36,8 @@ Before you can build this code, please make sure you have installed the required
 
 Building this software should work out of the box if you have installed all packages. Here an example how it should look like:
 
-  [haver@fpga04g1 genwqe-user]$ make 
-  make[1]: Entering directory '/home/haver/genwqe-user/lib'
+    [haver@fpga04g1 genwqe-user]$ make 
+    make[1]: Entering directory '/home/haver/genwqe-user/lib'
 	[CC]	wrapper.o
 	[CC]	wrapper.o
 	[CC]	hardware.o
@@ -64,8 +64,8 @@ Building this software should work out of the box if you have installed all pack
 	[CC]	libzHW-4.0.2-12-g9ca4-dirty.so
 	[CC]	libcard-4.0.2-12-g9ca4-dirty.so
 	[CC]	libDDCB-4.0.2-12-g9ca4-dirty.so
-  make[1]: Leaving directory '/home/haver/genwqe-user/lib'
-  make[1]: Entering directory '/home/haver/genwqe-user/tools'
+    make[1]: Leaving directory '/home/haver/genwqe-user/lib'
+    make[1]: Entering directory '/home/haver/genwqe-user/tools'
 	[CC]	force_cpu.o
 	[CC]	force_cpu.o
 	[CC]	genwqe_vpd_common.o
@@ -105,8 +105,8 @@ Building this software should work out of the box if you have installed all pack
 	[CC]	genwqe_vpdconv
 	[CC]	genwqe_vpdupdate
 	[CC]	csv2bin
-  make[1]: Leaving directory '/home/haver/genwqe-user/tools'
-  [haver@fpga04g1 genwqe-user]$ 
+    make[1]: Leaving directory '/home/haver/genwqe-user/tools'
+    [haver@fpga04g1 genwqe-user]$ 
 
 ## Build and install private version of software zlib
 
