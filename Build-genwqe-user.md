@@ -1,0 +1,86 @@
+## Dependencies
+
+Before you can build this code, please make sure you have installed the required packages.
+
+- GNU make: make
+- git
+- Compiler, libc: gcc, glibc, glibc-devel
+- software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel
+
+## Build this Code
+
+Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
+
+    [haver@fpga04g1 genwqe-user]$ make 
+    make[1]: Entering directory '/home/haver/genwqe-user/lib'
+	[CC]	wrapper.o
+	[CC]	wrapper.o
+	[CC]	hardware.o
+	[CC]	hardware.o
+	[CC]	software.o
+	[CC]	software.o
+	[CC]	libzHW.o
+	[CC]	libzHW.o
+	[CC]	inflate.o
+	[CC]	inflate.o
+	[CC]	deflate.o
+	[CC]	deflate.o
+	[LD]	__libzHW.o
+	[CC]	libddcb.o
+	[CC]	libddcb.o
+	[CC]	ddcb_card.o
+	[CC]	ddcb_card.o
+	[LD]	__libDDCB.o
+	[CC]	libcard.o
+	[CC]	libcard.o
+	[LD]	__libcard.o
+	[LD]	__libzADC.o
+	[CC]	libzADC-4.0.2-12-g9ca4-dirty.so
+	[CC]	libzHW-4.0.2-12-g9ca4-dirty.so
+	[CC]	libcard-4.0.2-12-g9ca4-dirty.so
+	[CC]	libDDCB-4.0.2-12-g9ca4-dirty.so
+    make[1]: Leaving directory '/home/haver/genwqe-user/lib'
+    make[1]: Entering directory '/home/haver/genwqe-user/tools'
+	[CC]	force_cpu.o
+	[CC]	force_cpu.o
+	[CC]	genwqe_vpd_common.o
+	[CC]	genwqe_vpd_common.o
+	[CC]	genwqe_update.o
+	[CC]	genwqe_update.o
+	[CC]	genwqe_gzip.o
+	[CC]	genwqe_gzip.o
+	[CC]	genwqe_gunzip.o
+	[CC]	zlib_mt_perf.o
+	[CC]	zlib_mt_perf.o
+	[CC]	genwqe_memcopy.o
+	[CC]	genwqe_memcopy.o
+	[CC]	genwqe_echo.o
+	[CC]	genwqe_echo.o
+	[CC]	genwqe_peek.o
+	[CC]	genwqe_peek.o
+	[CC]	genwqe_poke.o
+	[CC]	genwqe_poke.o
+	[CC]	genwqe_cksum.o
+	[CC]	genwqe_cksum.o
+	[CC]	genwqe_vpdconv.o
+	[CC]	genwqe_vpdconv.o
+	[CC]	genwqe_vpdupdate.o
+	[CC]	genwqe_vpdupdate.o
+	[CC]	csv2bin.o
+	[CC]	csv2bin.o
+	[CC]	genwqe_update
+	[CC]	genwqe_gzip
+	[CC]	genwqe_gunzip
+	[CC]	zlib_mt_perf
+	[CC]	genwqe_memcopy
+	[CC]	genwqe_echo
+	[CC]	genwqe_peek
+	[CC]	genwqe_poke
+	[CC]	genwqe_cksum
+	[CC]	genwqe_vpdconv
+	[CC]	genwqe_vpdupdate
+	[CC]	csv2bin
+    make[1]: Leaving directory '/home/haver/genwqe-user/tools'
+    [haver@fpga04g1 genwqe-user]$ 
+
+If you encounter problems. Please file an issue, such that we can try to solve any problem.
