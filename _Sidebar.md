@@ -1,2 +1,2 @@
-[Home](Home)
-[Build your own zlib](Build your own zlib)
+- [Home](Home)
+- [Build your own zlib](Build your own zlib)
