@@ -1,1 +1,1 @@
-[Build your own zlib](BuildzLib)
+[Build your own zlib](Build your own zlib)
