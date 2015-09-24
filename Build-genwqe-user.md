@@ -4,8 +4,9 @@ Before you can build this code, please make sure you have installed the required
 
 - GNU make: make
 - git
+- help2man: Little tool to generate man-pages from help texts. Some distros have it, some don't. Please see here [help2man](https://www.gnu.org/software/help2man/)
 - Compiler, libc: gcc, glibc, glibc-devel
-- software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel
+- software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel. If there is no development package containing zlib.h, please see instructions how to compile and install your own zlib in /opt/genwqe/include|lib.
 
 ## Build this Code
 
