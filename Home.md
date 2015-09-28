@@ -25,6 +25,7 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 
 ### Links
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
++ [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
 + [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
 + [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
 + [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
