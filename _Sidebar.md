@@ -1,3 +1,4 @@
 - [Home](Home)
 - [Build this code](Build genwqe-user)
 - [Build your own zlib](Build your own zlib)
+- [Explore performance with zlib_mt_perf](Explore performance with zlib_mt_perf)
