@@ -10,9 +10,27 @@ Before you can build this code, please make sure you have installed the required
 
 ## Build this Code
 
+First build and install a sufficiently new software zlib.
+
+    wget http://www.zlib.net/zlib-1.2.8.tar.gz
+    tar xfvz zlib-1.2.8.tar.gz
+    cd zlib-1.2.8
+    CFLAGS=-O2 ./configure --prefix=/opt/genwqe
+    make
+    sudo make install
+
+For our CAPI version you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and 
+
+    git clone https://github.com/ibm-capi/libcxl
+    cd libcxl
+    make
+    cp libcxl.so /opt/genwqe/lib
+
 Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
 
-    [haver@fpga04g1 genwqe-user]$ make 
+    git clone https://github.com/ibm-genwqe/genwqe-user
+    cd genwqe-user
+    make 
     make[1]: Entering directory '/home/haver/genwqe-user/lib'
 	[CC]	wrapper.o
 	[CC]	wrapper.o
@@ -82,6 +100,7 @@ Building this software should work out of the box if you have installed all requ
 	[CC]	genwqe_vpdupdate
 	[CC]	csv2bin
     make[1]: Leaving directory '/home/haver/genwqe-user/tools'
-    [haver@fpga04g1 genwqe-user]$ 
+
+    sudo make install
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
