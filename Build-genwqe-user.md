@@ -19,7 +19,7 @@ First build and install a sufficiently new software zlib.
     make
     sudo make install
 
-For our CAPI version you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and 
+For our System p version including CAPI support you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and libcxl must be in the same directory.
 
     git clone https://github.com/ibm-capi/libcxl
     cd libcxl
