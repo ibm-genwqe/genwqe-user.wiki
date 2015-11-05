@@ -24,7 +24,7 @@ For our CAPI version you need libcxl which can be found here: https://github.com
     git clone https://github.com/ibm-capi/libcxl
     cd libcxl
     make
-    cp libcxl.so /opt/genwqe/lib
+    sudo cp libcxl.so /opt/genwqe/lib
 
 Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
 
