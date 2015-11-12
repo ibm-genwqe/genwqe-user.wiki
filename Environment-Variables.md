@@ -9,7 +9,7 @@ The hardware zlib supports environment variables to switch between the hardware-
  - 0x8: Generate summary
 - ZLIB_DEFLATE_IMPL
  - 0x00: SW, 0x01: HW The last 4 bits are used to switch between the hard- and software-implementation. The upper bits are used to control some internal optimizations. Since some of those are only useful for certain use-cases, we did not enable them by default.
- - 0x20: ZLIB_FLAG_CACHE_HANDLES Keep file-handles to the card open, even if no stream is in use anymore
+ - 0x20: ZLIB_FLAG_CACHE_HANDLES Keep file-handles/worker threads to the card open/alive, even if no stream is in use anymore
  - 0x40: ZLIB_FLAG_OMIT_LAST_DICT Useful for cases like Genomics, or filesystems where the dictionary is not used after the operation completed, e.g. Z_FULL_FLUSH, etc
  - 0x80: ZLIB_FLAG_USE_POLLING Use polling mode, only for CAPI
 - ZLIB_INFLATE_IMPL
