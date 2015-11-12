@@ -3,3 +3,4 @@
 - [Build your own zlib](Build your own zlib)
 - [Explore performance with zlib_mt_perf](Explore performance with zlib_mt_perf)
 - [Packages for Distributions](Packages for Distributions)
+- [Environment Variables](Environment Variables)
