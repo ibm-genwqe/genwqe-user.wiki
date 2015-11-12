@@ -5,10 +5,14 @@ The hardware zlib supports environment variables to switch between the hardware-
 - ZLIB_TRACE: Turn on tracing bits:
  - 0x1: General
  - 0x2: Hardware
- - 0x4: Software (unused)
+ - 0x4: Software
  - 0x8: Generate summary
-- ZLIB_DEFLATE_IMPL: Use software or hardware for deflate: 0: SW/1: HW
-- ZLIB_INFLATE_IMPL: Use software or hardware for inflate: 0: SW/1: HW
+- ZLIB_DEFLATE_IMPL: Use software or hardware for deflate: 0x0: SW, 0x1: HW
+ - The last 4 bits are used to switch between the hard- and software-implementation. The upper bits are used to control some internal optimizations. Since some of those are only useful for certain use-cases, we did not enable them by default.
+ - 0x20: ZLIB_FLAG_CACHE_HANDLES /* Keep file-handles to the card open, even if no stream is in use anymore */
+ - 0x40: ZLIB_FLAG_OMIT_LAST_DICT /* Useful for cases like Genomics, or filesystems where the dictionary is not used after the operation completed, e.g. Z_FULL_FLUSH, etc */
+ - 0x80: ZLIB_FLAG_USE_POLLING /* Use polling mode only for CAPI */
+- ZLIB_INFLATE_IMPL: Use software or hardware for inflate: 0x0: SW, 0x1: HW
 - ZLIB_IBUF_TOTAL: Size of compression buffer, e. g. 768KiB. Setting this variable to 0 disables compression buffering support.
 - ZLIB_OBUF_TOTAL: Size of decompression buffer e. g. 128KiB. Setting this variable to 0 disables decompression buffering support.
 - ZLIB_INFLATE_THRESHOLD: Size of the threshold on the inflate output buffer on the first inflate call. If the given buffer is smaller than the threshold the library will fall back to software decompression to save overhead for trying to decompress with such small buffers. 16KiB is a good default value.
