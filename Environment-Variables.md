@@ -1,6 +1,7 @@
 The hardware zlib supports environment variables to switch between the hardware- and software implementation. Using the environment variables allows to enable/disable either hardware supported compression as well as decompression. User can analyse their application performance using any combination. It is possible to enable tracing output, helping to understand the applications behaviour and in particular the buffer sizes used for input and output buffers. Using environment variables, to control the hardware specific code, allows to keep the binary zlib interface as is.
 
 - **ZLIB_CARD**: Card ID to be used. The library supports intelligent selection of cards to exploit multiple cards within a system/partition (currently only GenWQE). In addition this feature supports retrying failing requests on alternate cards. To use this ZLIB_CARD can be set to -1.
+- **ZLIB_ACCELERATOR**: Use CAPI or GenWQE (PCIe) cards. The default is GenWQE. In order to use a CAPI GZIP card with zlib, set ZLIB_ACCELERATOR to CAPI.
 - **ZLIB_VERBOSE**: Turn on low level code debug-info.
 - **ZLIB_TRACE**: Turn on tracing bits:
  - 0x1: General
