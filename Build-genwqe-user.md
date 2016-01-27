@@ -102,16 +102,16 @@ Building this software should work out of the box if you have installed all requ
 
     sudo make install
 
-## Setup a udev rule
+## Setup a udev rule for the CAPI card
 
 Assuming that you like to use the CAPI card as regular user, you need to setup a udev rule:
 
-   cat /etc/udev/rules.d/72-cxl.rules
-   SUBSYSTEM=="cxl", ATTRS{mode}=="dedicated_process", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
-   SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
-   	KERNEL=="afu[0-9]*.[0-9]*s", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
-   SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
-   	KERNEL=="afu[0-9]*.[0-9]*m", MODE="0666" GROUP="root"
+    cat /etc/udev/rules.d/72-cxl.rules
+    SUBSYSTEM=="cxl", ATTRS{mode}=="dedicated_process", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
+    SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
+    	KERNEL=="afu[0-9]*.[0-9]*s", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
+    SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
+    	KERNEL=="afu[0-9]*.[0-9]*m", MODE="0666" GROUP="root"
 
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
