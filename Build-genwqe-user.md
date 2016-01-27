@@ -19,12 +19,11 @@ First build and install a sufficiently new software zlib.
     make
     sudo make install
 
-For our System p version including CAPI support you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and libcxl must be in the same directory.
+For our System p version including CAPI support you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and libcxl must be in the same directory. The libcxl build requires an internet connection to download the cxl.h kernel header file. If you do not have that, you need to copy the file manually into the build tree.
 
     git clone https://github.com/ibm-capi/libcxl
     cd libcxl
     make
-    sudo cp libcxl.so /opt/genwqe/lib
 
 Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
 
@@ -102,5 +101,17 @@ Building this software should work out of the box if you have installed all requ
     make[1]: Leaving directory '/home/haver/genwqe-user/tools'
 
     sudo make install
+
+## Setup a udev rule
+
+Assuming that you like to use the CAPI card as regular user, you need to setup a udev rule:
+
+   cat /etc/udev/rules.d/72-cxl.rules
+   SUBSYSTEM=="cxl", ATTRS{mode}=="dedicated_process", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
+   SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
+   	KERNEL=="afu[0-9]*.[0-9]*s", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
+   SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
+   	KERNEL=="afu[0-9]*.[0-9]*m", MODE="0666" GROUP="root"
+
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
