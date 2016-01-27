@@ -102,9 +102,17 @@ Building this software should work out of the box if you have installed all requ
 
     sudo make install
 
-## Setup a udev rule for the CAPI card
+## Setup udev rule for GenWQE card
 
-Assuming that you like to use the CAPI card as regular user, you need to setup a udev rule:
+For the case that your Linux distribution not yet have an udev rule setting the genwqe device node to read-write for everyone. You can try this:
+
+    cat etc/udev/rules.d/52-genwqedevices.rules 
+    KERNEL=="genwqe*", MODE="0666"
+
+
+## Setup udev rule for the CAPI card
+
+Assuming that you like to use the CAPI card as regular user, you need to setup a udev rule for the CAPI card too:
 
     cat /etc/udev/rules.d/72-cxl.rules
     SUBSYSTEM=="cxl", ATTRS{mode}=="dedicated_process", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
