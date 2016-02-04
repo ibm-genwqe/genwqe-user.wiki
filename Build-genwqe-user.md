@@ -106,7 +106,7 @@ Building this software should work out of the box if you have installed all requ
 
 For the case that your Linux distribution not yet have an udev rule setting the genwqe device node to read-write for everyone. You can try this:
 
-    cat etc/udev/rules.d/52-genwqedevices.rules 
+    cat /etc/udev/rules.d/52-genwqedevices.rules 
     KERNEL=="genwqe*", MODE="0666"
 
 
