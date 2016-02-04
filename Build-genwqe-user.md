@@ -10,7 +10,7 @@ Before you can build this code, please make sure you have installed the required
 
 ## Build this Code
 
-First build and install a sufficiently new software zlib.
+If your distribution uses a recently old software zlib and has the development package installed, you do not need to install a private zlib. Else you want to follow the following steps to build your own software zlib.
 
     wget http://www.zlib.net/zlib-1.2.8.tar.gz
     tar xfvz zlib-1.2.8.tar.gz
@@ -24,6 +24,20 @@ For our System p version including CAPI support you need libcxl which can be fou
     git clone https://github.com/ibm-capi/libcxl
     cd libcxl
     make
+
+In a new version of the code we included libcxl as a git submodule. You may need to do the following steps to sync it up, in case you build for your System p:
+
+    cd genwqe-user
+    git submodule init
+    Submodul 'ext/libcxl' (https://github.com/ibm-capi/libcxl) für Pfad 'ext/libcxl' in die Konfiguration eingetragen.
+    git submodule update
+    Klone nach 'ext/libcxl' ...
+    remote: Counting objects: 274, done.
+    remote: Total 274 (delta 0), reused 0 (delta 0), pack-reused 274
+    Empfange Objekte: 100% (274/274), 82.20 KiB | 0 bytes/s, Fertig.
+    Löse Unterschiede auf: 100% (178/178), Fertig.
+    Prüfe Konnektivität ... Fertig.
+    Submodul-Pfad: 'ext/libcxl': '4224b4f244acdf7846d06b37e42dd4a154630760' ausgecheckt
 
 Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
 
