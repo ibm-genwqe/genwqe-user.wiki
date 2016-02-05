@@ -1,8 +1,10 @@
+## Pre-build Packages
+
 See the following page to download pre-build packages for the most commonly used Linux distributions:
 
 - https://build.opensuse.org/project/show/home:krisman
 
-## Example Build
+## Try to build your own RPMs
 
 You can try to build you own rpm files using the rpmbuild target in our Makefile on rpm based Linux distributions. We tried that on Fedora and RHEL.
 
