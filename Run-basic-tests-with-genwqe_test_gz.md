@@ -6,37 +6,37 @@ You need to know which kind of hardware accelerator you are using. The script cu
 
 ### Install test-data
 
-   [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C1
-   Checking if /usr/bin/genwqe/gzip is there ... ok
-   Checking if /usr/bin/genwqe/gunzip is there ... ok
-   Testdata "/usr/share/testdata/testdata.tar.gz" is missing. Please install it first.
+    [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C1
+    Checking if /usr/bin/genwqe/gzip is there ... ok
+    Checking if /usr/bin/genwqe/gunzip is there ... ok
+    Testdata "/usr/share/testdata/testdata.tar.gz" is missing. Please install it first.
    
-   E.g.:
-     wget http://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz
-     sudo mkdir -p /usr/share/testdata/
-     sudo cp cantrbry.tar.gz /usr/share/testdata/testdata.tar.gz
+    E.g.:
+      wget http://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz
+      sudo mkdir -p /usr/share/testdata/
+      sudo cp cantrbry.tar.gz /usr/share/testdata/testdata.tar.gz
 
-   [haver@tul1g5 ~]$ sudo mkdir -p /usr/share/testdata/
-   [haver@tul1g5 ~]$ sudo cp cantrbry.tar.gz /usr/share/testdata/testdata.tar.gz
+    [haver@tul1g5 ~]$ sudo mkdir -p /usr/share/testdata/
+    [haver@tul1g5 ~]$ sudo cp cantrbry.tar.gz /usr/share/testdata/testdata.tar.gz
 
 ### Run the test and check results
 
 The script expects the test data at /usr/share/testdata/testdata.tar.gz. Copy some meaningful data into that location before you start the test. E.g. by following the instructions printed out once no data is found. You can use your own data or use an example file, just like shown above.
 
-   [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C0
-   Checking if /usr/bin/genwqe/gzip is there ... ok
-   Checking if /usr/bin/genwqe/gunzip is there ... ok
+    [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C0
+    Checking if /usr/bin/genwqe/gzip is there ... ok
+    Checking if /usr/bin/genwqe/gunzip is there ... ok
 
 Without -v the test is pretty silent. Check $? to be 0 for success. If the test-case fails, it will starting to complain. Here a run with -v set:
 
-   [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C0 -v
-   Checking if /usr/bin/genwqe/gzip is there ... ok
-   Checking if /usr/bin/genwqe/gunzip is there ... ok
-   Preparing data...
-   Waiting for jobs to terminate ...
-   Runtime: 0:0:30 [H:M:S]
-   Cleaning up source data...
-   Done
+    [haver@tul1g5 ~]$ genwqe_test_gz -AGENWQE -C0 -v
+    Checking if /usr/bin/genwqe/gzip is there ... ok
+    Checking if /usr/bin/genwqe/gunzip is there ... ok
+    Preparing data...
+    Waiting for jobs to terminate ...
+    Runtime: 0:0:30 [H:M:S]
+    Cleaning up source data...
+    Done
 
 And finally the verbose version with -vv:
 
