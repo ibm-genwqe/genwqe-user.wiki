@@ -37,5 +37,5 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 + [CAPI Developers Community](https://www.ibm.com/developerworks/community/blogs/a661532e-1ec6-442f-b753-4ebb2c8f861b/entry/welcome_to_the_capi_forum?lang=en)
 + [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
-+ [Nice animation for GenWQE card](http://berotec.ddns.net:61969/)
++ [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
 
