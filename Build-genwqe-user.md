@@ -26,7 +26,7 @@ In our new version of the code, we included libcxl as a git submodule. You may n
 
 Cloning with --recursive should work too.
 
-Building this software should work out of the box if you have installed all required packages. Here an example how it should look like (using make -j<nr_cpus> should work too):
+Building this software should work out of the box if you have installed all required packages. Here an example how it should look like (using make -j32 should work too):
 
     git clone https://github.com/ibm-genwqe/genwqe-user
     cd genwqe-user
