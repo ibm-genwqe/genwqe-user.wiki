@@ -10,22 +10,7 @@ Before you can build this code, please make sure you have installed the required
 
 ## Build this Code
 
-If your distribution uses a recently old software zlib and has the development package installed, you do not need to install a private zlib. Else you want to follow the following steps to build your own software zlib.
-
-    wget http://www.zlib.net/zlib-1.2.8.tar.gz
-    tar xfvz zlib-1.2.8.tar.gz
-    cd zlib-1.2.8
-    CFLAGS=-O2 ./configure --prefix=/opt/genwqe
-    make
-    sudo make install
-
-For our System p version including CAPI support you need libcxl which can be found here: https://github.com/ibm-capi/libcxl. genwqe-user and libcxl must be in the same directory. The libcxl build requires an internet connection to download the cxl.h kernel header file. If you do not have that, you need to copy the file manually into the build tree.
-
-    git clone https://github.com/ibm-capi/libcxl
-    cd libcxl
-    make
-
-In a new version of the code we included libcxl as a git submodule. You may need to do the following steps to sync it up, in case you build for your System p:
+In our new version of the code, we included libcxl as a git submodule. You may need to do the following steps to sync it up, in case you build for your System p:
 
     cd genwqe-user
     git submodule init
@@ -39,7 +24,9 @@ In a new version of the code we included libcxl as a git submodule. You may need
     Prüfe Konnektivität ... Fertig.
     Submodul-Pfad: 'ext/libcxl': '4224b4f244acdf7846d06b37e42dd4a154630760' ausgecheckt
 
-Building this software should work out of the box if you have installed all required packages. Here an example how it should look like:
+Cloning with --recursive should work too.
+
+Building this software should work out of the box if you have installed all required packages. Here an example how it should look like (using make -j<nr_cpus> should work too):
 
     git clone https://github.com/ibm-genwqe/genwqe-user
     cd genwqe-user
@@ -134,6 +121,5 @@ Assuming that you like to use the CAPI card as regular user, you need to setup a
     	KERNEL=="afu[0-9]*.[0-9]*s", SYMLINK="cxl/%b", MODE="0666" GROUP="root"
     SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
     	KERNEL=="afu[0-9]*.[0-9]*m", MODE="0666" GROUP="root"
-
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
