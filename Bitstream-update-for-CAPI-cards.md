@@ -14,3 +14,5 @@ After the bitstream is updated a reload of the bitstream needs to be triggered:
 This needs to be done as superuser and please ensure that you do not run something important on the system you are using that operation. We saw older CAPI versions having problems with that. Once you tried that out a couple of times and it works, it should be stable.
 
 If for whatever reason this soft-reload is not working, you can powercycle/reboot the system to enforce the reload of the card.
+
+The Linux CAPI subsystem offers several sysfs interfaces. Please review the following documentation for details: [cxl driver sysfs interfaces](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/ABI/testing/sysfs-class-cxl)
