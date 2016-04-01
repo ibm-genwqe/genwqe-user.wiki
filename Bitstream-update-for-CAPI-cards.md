@@ -16,3 +16,20 @@ This needs to be done as superuser and please ensure that you do not run somethi
 If for whatever reason this soft-reload is not working, you can powercycle/reboot the system to enforce the reload of the card.
 
 The Linux CAPI subsystem offers several sysfs interfaces. Please review the following documentation for details: [cxl driver sysfs interfaces](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/ABI/testing/sysfs-class-cxl).
+
+### Multiple CAPI cards in your system
+
+If you have multiple CAPI cards in your system, it is not obvious at the first glance which one is which:
+
+    $ lspci | grep accel
+    0002:01:00.0 Processing accelerators: IBM Device 0477 (rev 01)
+    0004:01:00.0 Processing accelerators: IBM Device 0477 (rev 01)
+
+You can try using the psl_revsion sysfs entry to figure out, which card is supporting our compression feature:
+
+    $ cat /sys/class/cxl/card0/psl_revision 
+    12289
+    $ cat /sys/class/cxl/card1/psl_revision 
+    1
+
+In this case card1 would be the right one.
