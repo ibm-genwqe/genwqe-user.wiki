@@ -6,3 +6,4 @@
 - [Packages for Distributions](Packages for Distributions)
 - [Environment Variables](Environment Variables)
 - [Supervessel](Supervessel)
+- [Bitstream update for CAPI cards](Bitstream update for CAPI cards)
