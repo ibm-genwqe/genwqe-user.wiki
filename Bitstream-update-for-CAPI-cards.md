@@ -15,4 +15,4 @@ This needs to be done as superuser and please ensure that you do not run somethi
 
 If for whatever reason this soft-reload is not working, you can powercycle/reboot the system to enforce the reload of the card.
 
-The Linux CAPI subsystem offers several sysfs interfaces. Please review the following documentation for details: [cxl driver sysfs interfaces](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/ABI/testing/sysfs-class-cxl)
+The Linux CAPI subsystem offers several sysfs interfaces. Please review the following documentation for details: [cxl driver sysfs interfaces](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/ABI/testing/sysfs-class-cxl).
