@@ -33,3 +33,34 @@ You can try using the psl_revsion sysfs entry to figure out, which card is suppo
     1
 
 In this case card1 would be the right one.
+
+### Query the CAPI bitstream version for CGZIP
+
+You can use the genwqe_echo command to get the bitstream version information. Use it as follows:
+
+    haver@tul2eth3:~$ genwqe_echo -ACAPI -C0 -H
+     cr_device:          0x0000000000000602
+     cr_vendor:          0x0000000000001014
+     cr_class:           0x0000000000120000
+     Version Reg:        0x0000465016031600
+     Appl. Reg:          0x06030003475a4950
+     Afu Config Reg:     0x0000000000020000
+     Afu Status Reg:     0x0000000000002400
+     Afu Cmd Reg:        0x0000000000000000
+     Free Run Timer:     0x00012005a8ca2cd8
+     DDCBQ Start Reg:    0x0000000010070000
+     DDCBQ Conf Reg:     0xf00d000000030000
+     DDCBQ Cmd Reg:      0x0000000000000000
+     DDCBQ Stat Reg:     0xf00d000000000000
+     DDCBQ Context ID:   0x0000000000000000
+     DDCBQ WT Reg:       0x0000000000000000
+     FIR Reg [00001000]: 0x0001100000000000
+     FIR Reg [00001008]: 0x0001100800000000
+     FIR Reg [00001010]: 0x0001101000000000
+     FIR Reg [00001018]: 0x0001101800000000
+     FIR Reg [00001020]: 0x0001102000000000
+     FIR Reg [00001028]: 0x0001102800000000
+    
+    --- UNIT #1 echo statistics ---
+    0 packets transmitted, 0 received, 0 lost, 100% packet loss, queue 0 usec
+
