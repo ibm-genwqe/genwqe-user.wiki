@@ -1,13 +1,12 @@
-To update the CAPI version of our compression FPGA card the following tools can be used:
+To update the CAPI version of our compression FPGA card the following tool can be used:
 
 * [capi_flash.pl](https://github.com/open-power/capiflash/blob/master/src/build/install/resources/capi_flash.pl) (recommended)
-* [capi-flash-script](https://github.com/mbrobbel/capi-flash-script)
 
 The Nallatech card can store two bitstreams. One (default:0) is loaded after power on. The other one is used to recover problems with the default bitstream (backup: 1). As consequence we recommend updating the default bitstream, reload and check if you get the expected results. If not, something has gone wrong and you can use the backup bitstream to recover the situation. Only update the backup bitstream, if you are absolutely sure that it works.
 
 The currently supported cards are manufactured by Nallatech and use Altera FPGAs. Those require *.rbf files to be used. Depending on which personalization of the card one has, either the plain rbf, the compressed, or the encrypted + compressed rbf must be used.
 
-After the bitstream is updated a reload of the bitstream needs to be triggered:
+After the bitstream is updated, a reload of the bitstream needs to be triggered:
 
     echo 1 > /sys/class/cxl/card0/reset
 
@@ -32,7 +31,7 @@ You can try using the psl_revsion sysfs entry to figure out, which card is suppo
     $ cat /sys/class/cxl/card1/psl_revision 
     1
 
-In this case card1 would be the right one.
+In this case card1 would be a Nallatech card. Next thing you should check is if you have a CGZIP bitstream on the card. The next section shows how this is to be done.
 
 ### Query the CAPI bitstream version for CGZIP
 
