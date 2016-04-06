@@ -6,6 +6,36 @@ The Nallatech card can store two bitstreams. One (default:0) is loaded after pow
 
 The currently supported cards are manufactured by Nallatech and use Altera FPGAs. Those require *.rbf files to be used. Depending on which personalization of the card one has, either the plain rbf, the compressed, or the encrypted + compressed rbf must be used.
 
+Here is how it normally looks like:
+
+    # ./capi_flash.pl -p1 -f bitstreams/cgzip.603_0.20160316.r844-000_debug_basic_compressed.rbf  -t /sys/bu/pci/devices/0000:01:00.0
+    Target specified: /sys/bus/pci/devices/0000:01:00.0
+    
+    CAPI Adapter is : /sys/bus/pci/devices/0000:01:00.0
+      Device/Vendor ID: 0x04771014
+    
+     Image has no header
+    
+      VSEC Length/VSEC Rev/VSEC ID: 0x08001280
+        Version 0.12
+    
+    Programming User Partition with bitstreams/cgzip.603_0.20160316.r844-000_debug_basic_compressed.rbf
+      Program -> Address: 0x850000 for Size: 58 in blocks (32K Words or 128K Bytes)
+    
+    Erasing Flash
+    .......
+    
+    Programming Flash
+    Writing Buffer: 7423        
+    
+    Verifying Flash
+    Reading Block: 57        
+    
+    Erase Time:   46 seconds
+    Program Time: 19 seconds
+    Verify Time:  16 seconds
+    Total Time:   81 seconds
+
 After the bitstream is updated, a reload of the bitstream needs to be triggered:
 
     echo 1 > /sys/class/cxl/card0/reset
