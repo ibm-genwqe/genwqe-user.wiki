@@ -36,7 +36,14 @@ In this case card1 would be the right one.
 
 ### Query the CAPI bitstream version for CGZIP
 
-You can use the genwqe_echo command to get the bitstream version information. Use it as follows:
+To figure out if you have a CGZIP CAPI card you can query the AFU device/vendor ids:
+
+    haver@tul2eth3:~$ cat /sys/class/cxl/afu1.0s/device/cr0/device
+    0x0602
+
+The **0x0602** is unique for the CGZIP CAPI card.
+
+You can use the genwqe_echo command to get the detailed bitstream version information. Use it as follows:
 
     haver@tul2eth3:~$ genwqe_echo -ACAPI -C0 -H
      cr_device:          0x0000000000000602
