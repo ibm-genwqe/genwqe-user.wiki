@@ -22,4 +22,4 @@ The hardware zlib supports environment variables to switch between the hardware-
 - **ZLIB_IBUF_TOTAL**: Size of compression buffer, e. g. 768KiB. Setting this variable to 0 disables compression buffering support.
 - **ZLIB_OBUF_TOTAL**: Size of decompression buffer e. g. 128KiB. Setting this variable to 0 disables decompression buffering support.
 - **ZLIB_INFLATE_THRESHOLD**: Size of the threshold on the inflate output buffer on the first inflate call. If the given buffer is smaller than the threshold the library will fall back to software decompression to save overhead for trying to decompress with such small buffers. 16KiB is a good default value. You normally do not need to set that.
-- **ZLIB_LOGFILE***: When printing out zlib traces on stderr is not appropriate e.g. if you are using zlib within a daemon, which closes stdin, stdout, and stderr.
+- **ZLIB_LOGFILE**: When printing out zlib traces on stderr is not appropriate e.g. if you are using zlib within a daemon, which closes stdin, stdout, and stderr. We saw this when trying out the code for Apache or for MongoDB.
