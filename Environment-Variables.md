@@ -4,19 +4,19 @@ The hardware zlib supports environment variables to switch between the hardware-
 
 **NOTE**: Most of our tools e.g. gzip/gunzip allow to switch between GenWQE and CAPI using the -A <accelerator> parameter. In this case using the environment variable is not needed. Same applies to the ZLIB_CARD setting described below.
 
-- **ZLIB_CARD**: Card ID to be used. The library supports intelligent selection of cards to exploit multiple cards within a system/partition (currently only GenWQE). In addition this feature supports retrying failing requests on alternate cards. To use this ZLIB_CARD can be set to -1.
+- **ZLIB_CARD**: Card ID to be used. The library supports intelligent selection of cards to exploit multiple cards within a system/partition (currently only GenWQE). In addition this feature supports retrying failing requests on alternate cards. To use this ZLIB_CARD can be set to -1. Default setting is now -1.
 - **ZLIB_VERBOSE**: Turn on low level code debug-info.
 - **ZLIB_TRACE**: Turn on tracing bits:
  - 0x1: General
  - 0x2: Hardware
  - 0x4: Software
  - 0x8: Generate summary
-- **ZLIB_DEFLATE_IMPL**:
+- **ZLIB_DEFLATE_IMPL**: Default setting is to use hardware, so you normally do not need to set it as it was required for older versions.
  - 0x00: SW, 0x01: HW The last 4 bits are used to switch between the hard- and software-implementation. The upper bits are used to control some internal optimizations. Since some of those are only useful for certain use-cases, we did not enable them by default.
  - 0x20: Keep file-handles/worker threads to the card open/alive, even if no stream is in use anymore
  - 0x40: Useful for cases like Genomics, or filesystems where the dictionary is not used after the operation completed, e.g. Z_FULL_FLUSH, etc
  - 0x80: Use polling mode, only for CAPI
-- **ZLIB_INFLATE_IMPL**:
+- **ZLIB_INFLATE_IMPL**: Default setting is to use hardware, so you normally do not need to set it as it was required for older versions.
  - 0x00: SW, 0x01: HW Use software or hardware for inflate 
  - See above for control bits
 - **ZLIB_IBUF_TOTAL**: Size of compression buffer, e. g. 768KiB. Setting this variable to 0 disables compression buffering support.
