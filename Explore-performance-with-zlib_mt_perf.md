@@ -27,3 +27,17 @@ To get measurements without much influence of I/O, have /tmp to be a tmpfs for e
     sudo mount -t tmpfs /tmp /tmp
 
 Some installations use already a ram filesystem for /tmp, some do not. Do not forget to umount if you have mounted it as tmpfs.
+
+If you like to use the -l feature to monitor the CPU load during the experiment, you need to install the following packages:
+
+    apt-get install gnuplot
+    apt-get install sysstat
+
+Enable the sysstat service:
+ 
+   open "/etc/default/sysstat" , Change ENABLED="true"
+ 
+And start it:
+
+    service sysstat restart
+ 
