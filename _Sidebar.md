@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Build this code](Build genwqe-user)
 - [Build your own zlib](Build your own zlib)
-- [Explore performance with genwqe_mt_perf](Explore performance with zlib_mt_perf)
+- [Explore performance with genwqe_mt_perf](Explore performance with genwqe_mt_perf)
 - [Run basic tests with genwqe_test_gz](Run basic tests with genwqe_test_gz)
 - [Packages for Distributions](Packages for Distributions)
 - [Environment Variables](Environment Variables)
