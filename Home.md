@@ -20,19 +20,6 @@
 + EJ1A regular height: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 + EJ1B low profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 
-#### PCIe passthru Configuration
-+ [Linux on IBM Systems Enabling PCI passthrough](http://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabp/liabppcipassthrough.htm)
-
-Example how to setup the hard_limit parameter in your KVM-host XML config file:
-
-    <memory unit='KiB'>33554432</memory>
-    <currentMemory unit='KiB'>33554432</currentMemory>
-    <memtune>
-      <hard_limit unit='KiB'>134217728</hard_limit>
-    </memtune>
-
-Not setting the hard_limit parameter correctly can result in severe performance reduction.
-
 ### Links
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
 + [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
@@ -48,3 +35,18 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 + [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 + [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
+
+## Misc
+
+#### PCIe passthru Configuration
++ [Linux on IBM Systems Enabling PCI passthrough](http://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabp/liabppcipassthrough.htm)
+
+Example how to setup the hard_limit parameter in your KVM-host XML config file:
+
+    <memory unit='KiB'>33554432</memory>
+    <currentMemory unit='KiB'>33554432</currentMemory>
+    <memtune>
+      <hard_limit unit='KiB'>134217728</hard_limit>
+    </memtune>
+
+Not setting the hard_limit parameter correctly can result in severe performance reduction.
