@@ -5,6 +5,11 @@
 + [Generic Work Queue Engine (GenWQE) Application Programming Guide ](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Generic_Work_Queue_Engine_GenWQE_Application_Programming_Guide?lang=en)
 + [IBM® SDK, Java™ Technology Edition, Version 8: Enabling hardware compression acceleration on Power Systems](https://www-01.ibm.com/support/knowledgecenter/SSYKE2_8.0.0/com.ibm.java.aix.80.doc/user/power_compression.html?lang=en)
 
+### Packages
++ [Ubuntu GenWQE Packages](https://launchpad.net/~ibmpackages/+archive/ubuntu/genwqe)
++ [RHEL GenWQE Packages](http://www14.software.ibm.com/webapp/set2/sas/f/lopdiags/redhat/other/rhel7.html)
++ [SuSE](FIXME ... put in link)
+
 ### IBM System p
 #### Feature Codes to order GenWQE FPGA cards
 + EJ12 regular height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
@@ -38,4 +43,3 @@ Not setting the hard_limit parameter correctly can result in severe performance 
 + [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 + [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
-
