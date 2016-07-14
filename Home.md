@@ -18,7 +18,7 @@
 + EJ1A regular height: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 + EJ1B low profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 
-# Links
+## Links
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
 + [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
 + [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
@@ -34,9 +34,9 @@
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 + [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
 
-# Misc
+## Misc
 
-## PCIe passthru Configuration
+### PCIe passthru Configuration
 
 The following information is only needed for the PCIe version of the card.
 
