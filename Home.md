@@ -39,6 +39,9 @@
 # Misc
 
 ## PCIe passthru Configuration
+
+The following information is only needed for the PCIe version of the card.
+
 + [Linux on IBM Systems Enabling PCI passthrough](http://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabp/liabppcipassthrough.htm)
 
 Example how to setup the hard_limit parameter in your KVM-host XML config file:
