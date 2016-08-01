@@ -1,6 +1,7 @@
 # Welcome to the genwqe-user wiki!
 
 ## Documentation
++ [CAPI accelerated GZIP Compression Adapter User’s guide](https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/W51a7ffcf4dfd_4b40_9d82_446ebc23c550/page/CAPI%20accelerated%20GZIP%20Compression%20Adapter%20User’s%20guide)
 + [Generic Work Queue Engine (GenWQE) introduction](https://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabt/liabtkickoff.htm)
 + [Generic Work Queue Engine (GenWQE) Application Programming Guide ](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Generic_Work_Queue_Engine_GenWQE_Application_Programming_Guide?lang=en)
 + [IBM® SDK, Java™ Technology Edition, Version 8: Enabling hardware compression acceleration on Power Systems](https://www-01.ibm.com/support/knowledgecenter/SSYKE2_8.0.0/com.ibm.java.aix.80.doc/user/power_compression.html?lang=en)
@@ -10,9 +11,12 @@
 + [RHEL GenWQE Packages](http://www14.software.ibm.com/webapp/set2/sas/f/lopdiags/redhat/other/rhel7.html)
 + [SuSE](FIXME ... put in link)
 
+## Feature Codes to order the CAPI GenWQE FPGA cards
++ EJ1A full-heigh and EJ1B low-profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm)
+
 ## Feature Codes to order PCIe GenWQE FPGA cards
-+ EJ12 regular height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
-+ EJ13 low profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
++ EJ12 full-height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
++ EJ13 low-profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
 
 ## Feature Codes to order CAPI GenWQE FPGA cards
 + EJ1A regular height: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
