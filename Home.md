@@ -11,16 +11,13 @@
 + [RHEL GenWQE Packages](http://www14.software.ibm.com/webapp/set2/sas/f/lopdiags/redhat/other/rhel7.html)
 + [SuSE](FIXME ... put in link)
 
-## Feature Codes to order the CAPI GenWQE FPGA cards
-+ EJ1A full-heigh and EJ1B low-profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm)
+## Feature Codes to order CAPI GenWQE FPGA cards
++ EJ1A regular height: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
++ EJ1B low profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 
 ## Feature Codes to order PCIe GenWQE FPGA cards
 + EJ12 full-height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
 + EJ13 low-profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
-
-## Feature Codes to order CAPI GenWQE FPGA cards
-+ EJ1A regular height: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
-+ EJ1B low profile: [CAPI Compression Accelerator Adapter (FC EJ1A and EJ1B; CCIN 2CF0)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej1a.htm?cp=POWER8%2F9-2-4-1-0-7)
 
 ## Links
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
