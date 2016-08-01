@@ -34,6 +34,7 @@
 + [IBM z Systems Data Compression (zEDC) for z/OS and zEDC Express](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=PM&subtype=BR&htmlfid=ZSB03059USEN)
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 + [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
++ [Addressing Is The Secret Of Power8 CAPI](http://www.nextplatform.com/2015/06/22/the-secret-of-power8-capi-is-addressing/)
 
 ## Misc
 
