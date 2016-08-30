@@ -1,7 +1,7 @@
 # Welcome to the genwqe-user wiki!
 
 ## Documentation
-+ [CAPI accelerated GZIP Compression Adapter User’s guide](https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/W51a7ffcf4dfd_4b40_9d82_446ebc23c550/page/CAPI%20accelerated%20GZIP%20Compression%20Adapter%20User’s%20guide)
++ [CAPI accelerated GZIP Compression Adapter User’s guide](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Introducting_the_CAPI_accelerated_GZIP_card?lang=en)
 + [Generic Work Queue Engine (GenWQE) Application Programming Guide ](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/Generic_Work_Queue_Engine_GenWQE_Application_Programming_Guide?lang=en)
 + [Generic Work Queue Engine (GenWQE) introduction](https://www-01.ibm.com/support/knowledgecenter/linuxonibm/liabt/liabtkickoff.htm)
 + [IBM® SDK, Java™ Technology Edition, Version 8: Enabling hardware compression acceleration on Power Systems](https://www-01.ibm.com/support/knowledgecenter/SSYKE2_8.0.0/com.ibm.java.aix.80.doc/user/power_compression.html?lang=en)
