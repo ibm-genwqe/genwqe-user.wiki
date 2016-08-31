@@ -19,6 +19,12 @@
 + EJ12 full-height: [PCIe3 FPGA Accelerator Adapter (FC EJ12; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej12.htm?cp=POWER8%2F3-3-9-1-1-44)
 + EJ13 low-profile: [PCIe3 LP FPGA Accelerator Adapter (FC EJ13; CCIN 59AB)](http://www-01.ibm.com/support/knowledgecenter/POWER8/p8hcd/fcej13.htm?cp=POWER8%2F1-2-9-1-1-50&lang=en)
 
+## CAPI Information
+
++ [General CAPI Information](http://www14.software.ibm.com/webapp/set2/sas/f/capi/home.html)
++ [What does CAPI provide?](http://www14.software.ibm.com/webapp/set2/sas/f/capi/capidetails.html)
++ [Examples for available CAPI solutions](http://www14.software.ibm.com/webapp/set2/sas/f/capi/capiexamples.html)
+
 ## Links
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
 + [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
