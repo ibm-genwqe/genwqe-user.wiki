@@ -30,7 +30,7 @@
 + [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
 + [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
 + [IBM LinuxONE™ and Open Source Demo ](https://www.youtube.com/watch?v=VWBNoIwGEjo&lnk=w3news)
-+ [ POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
++ [POWER8 Scale-Out: CAPI & Hardware Acceleration](https://www.youtube.com/watch?v=h1SE48_aHRo)
 + [POWER8 Coherent Accelerator Processor Interface (CAPI)](http://www-304.ibm.com/webapp/set2/sas/f/capi/home.html)
 + [Nallatech Collaborates with OpenPOWER Foundation](http://www.nallatech.com/capi-fpga-accelerator-platform/)
 + [POWER8 CAPI Flash: In-memory expansion to speed data access](https://www.ibm.com/developerworks/community/blogs/fe313521-2e95-46f2-817d-44a4f27eba32/entry/power8_capi_flash_in_memory_expansion_to_speed_data_access?lang=en)
@@ -41,6 +41,7 @@
 + [New zEDC Express Adapter Compresses Data Faster While Using Less CPU](http://ibmsystemsmag.com/mainframe/trends/IBM-Announcements/zedc_compression/)
 + [Nice animation of GenWQE card](http://berotec.ddns.net:61969/)
 + [Addressing Is The Secret Of Power8 CAPI](http://www.nextplatform.com/2015/06/22/the-secret-of-power8-capi-is-addressing/)
++ [Sam2bam: High-Performance Framework for NGS Data Preprocessing Tools](https://arxiv.org/abs/1608.01753)
 
 ## Misc
 
