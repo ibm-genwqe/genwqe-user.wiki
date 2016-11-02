@@ -32,6 +32,9 @@ To build libcxl the cxl.h kernel header file is required. The libcxl build will 
     $ mkdir -p genwqe-user/ext/libcxl/include/misc
     $ cp /where_ever_you_have_cxl_h/cxl.h genwqe-user/ext/libcxl/include/misc/
 
+The most recent version can be found here: 
+[cxl.h](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/uapi/misc/cxl.h?id=refs/tags/v4.9-rc3). Still you should try to use the one coming with the kernel you are using.
+
 Now you can build the code:
 
     cd genwqe-user
