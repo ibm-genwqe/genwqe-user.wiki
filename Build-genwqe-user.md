@@ -37,17 +37,17 @@ The most recent version can be found here:
 
 Now you can build the code:
 
-    cd genwqe-user
-    make BUNDLE_LIBCXL=1
-    sudo make install
+    $ cd genwqe-user
+    $ make BUNDLE_LIBCXL=1
+    $ sudo make install
 
 ## Build Code not using libcxl (System z) or linking it in dynamically (System p/ppc64le)
 
 Please clone the git and build the code as follows:
 
-    git clone https://github.com/ibm-genwqe/genwqe-user
-    cd genwqe-user
-    make 
+    $ git clone https://github.com/ibm-genwqe/genwqe-user
+    $ cd genwqe-user
+    $ make 
     make[1]: Entering directory '/home/haver/genwqe-user/lib'
 	[CC]	wrapper.o
 	[CC]	wrapper.o
@@ -118,7 +118,7 @@ Please clone the git and build the code as follows:
 	[CC]	csv2bin
     make[1]: Leaving directory '/home/haver/genwqe-user/tools'
 
-    sudo make install
+    $ sudo make install
 
 ## Setup udev rule for GenWQE card
 
