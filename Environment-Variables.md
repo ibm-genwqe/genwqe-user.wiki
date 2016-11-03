@@ -23,3 +23,11 @@ The hardware zlib supports environment variables to switch between the hardware-
 - **ZLIB_OBUF_TOTAL**: Size of decompression buffer e. g. 128KiB. Setting this variable to 0 disables decompression buffering support.
 - **ZLIB_INFLATE_THRESHOLD**: Size of the threshold on the inflate output buffer on the first inflate call. If the given buffer is smaller than the threshold the library will fall back to software decompression to save overhead for trying to decompress with such small buffers. 16KiB is a good default value. You normally do not need to set that.
 - **ZLIB_LOGFILE**: When printing out zlib traces on stderr is not appropriate e.g. if you are using zlib within a daemon, which closes stdin, stdout, and stderr.
+
+## Examples
+
+For samtools try setting ZLIB_INFLATE_IMPL=0x61 and ZLIB_DEFLATE_IMPL=0x61. ZLIB_ACCELERATOR=CAPI for the CAPI version or GENWQE for the PCIe version of the card. LD_PRELOAD should point to the genwqe version of zlib.
+
+Piccard is using JAVA. The JAVA included in Ubuntu links dynamically against libz, such that the settings from above should work too. Note that it might be that ldd does not show the dependency to libz, but we saw cases that other binaries were loaded, and those linked dynamically against libz, such that setting LD_PRELOAD worked too. Try setting ZLIB_TRACE=0xf to see if the genwqe zlib is being used.
+
+Consider setting ZLIB_LOGFILE such that you do not dump the accelerated zlib debug output to stderr, but into that file instead. This is also a good choice when using the accelerated zlib to speed up code running as daemon, since in that case mostly stdout, stderr and stdin are being closed by the application anyways.
