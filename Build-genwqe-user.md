@@ -9,7 +9,7 @@ Before you can build this code, please make sure you have installed the required
 - software version of zlib: The package name depends on the distribution you use. E.g. RHEL uses zlib and zlib-devel. If there is no development package containing zlib.h, please see instructions how to compile and install your own zlib in /opt/genwqe/include|lib.
 - libcxl for ppc64le installations
 
-## Build the code with libcxl statically included
+## Build the code with libcxl statically included (ppc64le)
 
 CAPI is only available for IBM System p. So all remarks in this section apply only for that platform.
 The CAPI version uses libcxl to gain access to the device. libcxl should be part of most System p Linux distributions by now, such that you can just build the code linking dynamically against it. This is the recommended way.
