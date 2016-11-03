@@ -11,7 +11,8 @@ Before you can build this code, please make sure you have installed the required
 
 ## Build the code with libcxl statically included
 
-The CAPI version uses libcxl to gain access to the device. libcxl should be part of most Linux distributions by now, such that you can just build the code linking dynamically against it. This is the recommended way.
+CAPI is only available for IBM System p. So all remarks in this section apply only for that platform.
+The CAPI version uses libcxl to gain access to the device. libcxl should be part of most System p Linux distributions by now, such that you can just build the code linking dynamically against it. This is the recommended way.
 
 If libcxl happens to be missing in your Linux installation (check with your package manager), you can build the genwqe-user code statically with libcxl. For this purpose you need to check out the code with libcxl included:
 
