@@ -139,6 +139,6 @@ Assuming that you like to use the CAPI card as regular user, you need to setup a
     SUBSYSTEM=="cxl", ATTRS{mode}=="afu_directed", \
     	KERNEL=="afu[0-9]*.[0-9]*m", MODE="0666" GROUP="root"
 
-Please note that if the access rights of your cxl device are not allowing your application to use the card, the hardware accelerated zlib will silently drop to software mode. Enable ZLIB_TRACE=0xf for debugging if you suspect that this has happened. When trying to transparently replace zlib, there is just no interface which allows to return this error condition. So the library is trying to resolve that gracefully by dropping to software mode. But that will of course prevent the desired performance improvement or CPU load reduction.
+Please note that if the access rights of your cxl device are not allowing your application to use the card, the hardware accelerated zlib will silently drop to software mode. Enable ZLIB_TRACE=0xf for debugging, if you suspect that this has happened. When trying to transparently replace zlib, there is just no interface which allows to return this error condition. So the library is trying to resolve that gracefully by dropping to software mode. But that will of course prevent the desired performance improvement or CPU load reduction.
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
