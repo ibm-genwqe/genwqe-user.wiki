@@ -24,6 +24,8 @@ The hardware zlib supports environment variables to switch between the hardware-
 - **ZLIB_INFLATE_THRESHOLD**: Size of the threshold on the inflate output buffer on the first inflate call. If the given buffer is smaller than the threshold the library will fall back to software decompression to save overhead for trying to decompress with such small buffers. 16KiB is a good default value. You normally do not need to set that.
 - **ZLIB_LOGFILE**: When printing out zlib traces on stderr is not appropriate e.g. if you are using zlib within a daemon, which closes stdin, stdout, and stderr.
 
+- **LD_PRELOAD**: This is a variable used by the program loader. It allows to load the hardware accelerated zlib before the loader tries to load the zlib software version installed on your system. Using this variable is a good way to replace the zlib software library with the hardware accelerated version. See our User's guide for an example how to use this.
+
 ## Examples
 
 For samtools try setting ZLIB_INFLATE_IMPL=0x61 and ZLIB_DEFLATE_IMPL=0x61. ZLIB_ACCELERATOR=CAPI for the CAPI version or GENWQE for the PCIe version of the card. LD_PRELOAD should point to the genwqe version of zlib.
