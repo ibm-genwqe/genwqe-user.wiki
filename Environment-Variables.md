@@ -26,6 +26,8 @@ The hardware zlib supports environment variables to switch between the hardware-
 
 - **LD_PRELOAD**: This is a variable used by the program loader. It allows to load the hardware accelerated zlib before the loader tries to load the zlib software version installed on your system. Using this variable is a good way to replace the zlib software library with the hardware accelerated version. See our User's guide for an example how to use this.
 
+- **LD_LIBRARY_PATH**: This variable is used by the loader to enhance the search path for the dynamically linked libraries. If you set this to a specific path, the loader tries to load any library from this location and only later tries the original load path. Since this trying might increase the load time a little, we think that using LD_PRELOAD instead works better and is less intrusive. We had one case were a specially setup program only worked with LD_PRELOAD and the trick with LD_LIBRARY_PATH failed. See loader documentation about the preferences it takes when processing those settings.
+
 ## Examples
 
 For samtools try setting ZLIB_INFLATE_IMPL=0x61 and ZLIB_DEFLATE_IMPL=0x61. ZLIB_ACCELERATOR=CAPI for the CAPI version or GENWQE for the PCIe version of the card. LD_PRELOAD should point to the genwqe version of zlib.
