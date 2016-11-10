@@ -1,10 +1,10 @@
 There is now a new tool for updating CAPI FPGA cards available. Please have a look at the projects webpage to see how to install and operate it:
 
-* [capi-flash-script](https://github.com/ibm-capi/capi-utils)
+* [capi-flash-script](https://github.com/ibm-capi/capi-utils) (recommended)
 
 To update the CAPI version of our compression FPGA card the following tool can be used:
 
-* [capi_flash.pl](https://github.com/open-power/capiflash/blob/master/src/build/install/resources/capi_flash.pl) (recommended)
+* [capi_flash.pl](https://github.com/open-power/capiflash/blob/master/src/build/install/resources/capi_flash.pl) (old version)
 
 The Nallatech card can store two bitstreams. One (default:0) is loaded after power on. The other one is used to recover problems with the default bitstream (backup: 1). As consequence we recommend updating the default bitstream, reload and check if you get the expected results. If not, something has gone wrong and you can use the backup bitstream to recover the situation. Only update the backup bitstream, if you are absolutely sure that it works.
 
