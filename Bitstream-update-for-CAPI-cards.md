@@ -1,3 +1,7 @@
+There is now a new tool for updating CAPI FPGA cards available. Please have a look at the projects webpage to see how to install and operate it:
+
+* [capi-flash-script](https://github.com/ibm-capi/capi-utils)
+
 To update the CAPI version of our compression FPGA card the following tool can be used:
 
 * [capi_flash.pl](https://github.com/open-power/capiflash/blob/master/src/build/install/resources/capi_flash.pl) (recommended)
@@ -99,4 +103,3 @@ You can use the genwqe_echo command to get the detailed bitstream version inform
     
     --- UNIT #1 echo statistics ---
     0 packets transmitted, 0 received, 0 lost, 100% packet loss, queue 0 usec
-
