@@ -6,4 +6,4 @@
 - [Packages for Distributions](https://github.com/ibm-genwqe/genwqe-user/wiki/Packages-for-Distributions)
 - [Environment Variables](https://github.com/ibm-genwqe/genwqe-user/wiki/Environment-Variables)
 - [Supervessel](Supervessel)
-- [Bitstream update for CAPI cards](Bitstream update for CAPI cards)
+- [Bitstream update for CAPI cards](https://github.com/ibm-genwqe/genwqe-user/wiki/Bitstream-update-for-CAPI-cards)
