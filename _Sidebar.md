@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Build this code](https://github.com/ibm-genwqe/genwqe-user/wiki/Build-genwqe-user)
-- [Build your own zlib](Build your own zlib)
+- [Build your own zlib](https://github.com/ibm-genwqe/genwqe-user/wiki/Build-your-own-zlib)
 - [Explore performance with genwqe_mt_perf](Explore performance with genwqe_mt_perf)
 - [Run basic tests with genwqe_test_gz](Run basic tests with genwqe_test_gz)
 - [Packages for Distributions](Packages for Distributions)
