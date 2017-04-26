@@ -4,6 +4,6 @@
 - [Explore performance with genwqe_mt_perf](https://github.com/ibm-genwqe/genwqe-user/wiki/Explore-performance-with-genwqe_mt_perf)
 - [Run basic tests with genwqe_test_gz](https://github.com/ibm-genwqe/genwqe-user/wiki/Run-basic-tests-with-genwqe_test_gz)
 - [Packages for Distributions](https://github.com/ibm-genwqe/genwqe-user/wiki/Packages-for-Distributions)
-- [Environment Variables](Environment Variables)
+- [Environment Variables](https://github.com/ibm-genwqe/genwqe-user/wiki/Environment-Variables)
 - [Supervessel](Supervessel)
 - [Bitstream update for CAPI cards](Bitstream update for CAPI cards)
