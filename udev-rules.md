@@ -21,7 +21,7 @@ Please note that if the access rights of your cxl device are not allowing your a
 
 After you have corrected the udev rules nicely, please reload your cxl (or genwqe_card) driver:
 
-    sudo rmmod cxl
-    sudo modprobe cxl
+    $ sudo rmmod cxl
+    $ sudo modprobe cxl
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
