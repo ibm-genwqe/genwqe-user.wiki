@@ -27,3 +27,15 @@ After you have put the appropriate udev rules in place, please reload your cxl (
     $ sudo modprobe cxl
 
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
+
+## Check if drivers are loaded correctly
+
+    $ lsmod
+    Module                  Size  Used by
+    leds_powernv            6424  0
+    powernv_rng             3364  0
+    ...
+    cxl                   209776  0
+    ipr                   146476  2
+
+Either the cxl or the genwqe_card module should appear here, depending which version of the GZIP accelerator you are using.
