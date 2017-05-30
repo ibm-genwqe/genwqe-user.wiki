@@ -19,4 +19,9 @@ Assuming that you like to use the CAPI card as regular user, you need to setup a
 
 Please note that if the access rights of your cxl device are not allowing your application to use the card, the hardware accelerated zlib will silently drop to software mode. Enable ZLIB_TRACE=0xf for debugging, if you suspect that this has happened. When trying to transparently replace zlib, there is just no interface which allows to return this error condition. So the library is trying to resolve that gracefully by dropping to software mode. But that will of course prevent the desired performance improvement or CPU load reduction.
 
+After you have corrected the udev rules nicely, please reload your cxl (or genwqe_card) driver:
+
+    sudo rmmod cxl
+    sudo modprobe cxl
+
 If you encounter problems. Please file an issue, such that we can try to solve any problem.
