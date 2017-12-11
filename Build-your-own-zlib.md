@@ -12,6 +12,7 @@ Our hardware accelerated libz loads the software libz automatically using the dl
 
     cd zlib-1.2.8
     CFLAGS=-O3 ./configure --prefix=/opt/genwqe
+
     make
 
 Normally you might assume that the ./configure step selects something like optimization (-O3) automatically. This seems not to be the case for libz. Therefore setting CFLAGS to something useful, is really what you like to do here. Otherwise you get a software zlib without optimization, and that might be slow depending on the platform you run the code onto.
