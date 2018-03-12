@@ -26,7 +26,7 @@
 + [Examples for available CAPI solutions](http://www14.software.ibm.com/webapp/set2/sas/f/capi/capiexamples.html)
 
 ## Links
-+ [A better way to compress big data](https://openpowerfoundation.org/blogs/a-better-way-to-compress-big-data/?platform=hootsuite)
++ [Center for Genome Research and Biocomputing (CGRB): A better way to compress big data](https://openpowerfoundation.org/blogs/a-better-way-to-compress-big-data/?platform=hootsuite)
 + [GenWQE Linux Device Driver required for the PCIe accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/genwqe)
 + [CXL Linux Kernel Support required for the CAPI accelerator](https://github.com/torvalds/linux/tree/master/drivers/misc/cxl)
 + [Initial posting of GenWQE Linux device driver on LKML](https://lkml.org/lkml/2013/12/9/329)
